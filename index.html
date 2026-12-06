@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPTIKA LEARNING | Fisika SMA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="loginScreen" class="login-screen">
+      <section class="login-art">
+        <div class="brand-mark">◉</div>
+        <span class="eyebrow">PHYSICS LEARNING SPACE</span>
+        <h1>OPTIKA<br /><span>LEARNING</span></h1>
+        <p>
+          Jelajahi cara kerja cahaya dan alat optik melalui pembelajaran yang
+          lebih interaktif.
+        </p>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="lens-art">◎</div>
+        <small>Belajar Fisika • Pahami Fenomena • Temukan Konsep</small>
+      </section>
+      <section class="login-panel">
+        <div class="login-card">
+          <div class="mobile-brand">◉ OPTIKA LEARNING</div>
+          <span class="eyebrow">SELAMAT DATANG KEMBALI</span>
+          <h2>Masuk ke akunmu</h2>
+          <p class="muted">Pilih peran dan masukkan informasi akun.</p>
+          <form id="loginForm">
+            <label>Nama lengkap</label
+            ><input
+              id="fullName"
+              placeholder="Masukkan nama lengkap"
+              required
+            />
+            <label>Username</label
+            ><input id="username" placeholder="Masukkan username" required />
+            <label>Password</label>
+            <div class="password-wrap">
+              <input
+                id="password"
+                type="password"
+                placeholder="Masukkan password"
+                required
+              /><button type="button" class="eye" id="togglePassword">◉</button>
+            </div>
+            <label>Masuk sebagai</label>
+            <select id="role">
+              <option value="student">Siswa</option>
+              <option value="teacher">Guru</option>
+            </select>
+            <div id="pinWrap" class="hidden">
+              <label>PIN Guru</label
+              ><input
+                id="teacherPin"
+                inputmode="numeric"
+                placeholder="Masukkan PIN Guru"
+              />
+            </div>
+            <button class="btn primary full" type="submit">
+              LOGIN <span>→</span>
+            </button>
+            <div id="loginError" class="error"></div>
+          </form>
+          <div class="demo-box">
+            <strong>AKUN DEMO WEBSITE</strong>
+            <div>
+              <b>Guru</b> · Username: guru · Password: guru123 · PIN:
+              <b>123456</b>
+            </div>
+            <div><b>Siswa</b> · Username: siswa · Password: siswa123</div>
+            <small>PIN Guru hanya diperlukan saat masuk sebagai Guru.</small>
+          </div>
+          <p class="copyright">© 2026 OPTIKA LEARNING · Agnes Fitria</p>
+        </div>
+      </section>
+    </main>
+
+    <div id="app" class="app hidden">
+      <aside class="sidebar">
+        <div class="side-brand">
+          <span>◉</span>
+          <div><b>OPTIKA</b><small>LEARNING SPACE</small></div>
+        </div>
+        <div class="user-mini">
+          <div class="avatar" id="avatarInitial">A</div>
+          <div>
+            <b id="sideName">Pengguna</b><small id="sideRole">Siswa</small>
+          </div>
+        </div>
+        <nav id="sideNav"></nav>
+        <button class="logout" id="logoutBtn">↪ Keluar</button>
+        <div class="side-footer">Belajar Fisika dengan cara berbeda.</div>
+      </aside>
+      <section class="main-area">
+        <header class="topbar">
+          <div>
+            <span class="eyebrow">OPTIKA LEARNING</span>
+            <h2 id="pageTitle">Beranda</h2>
+          </div>
+          <div class="top-user">
+            <span class="online-dot"></span><span id="topName">Pengguna</span>
+            <div class="avatar small">✦</div>
+          </div>
+        </header>
+        <div id="content" class="content"></div>
+        <footer>
+          OPTIKA LEARNING <span>•</span> Media Pembelajaran Fisika SMA
+        </footer>
+      </section>
+    </div>
+    <div id="toast" class="toast"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
